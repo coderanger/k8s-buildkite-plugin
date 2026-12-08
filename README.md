@@ -149,7 +149,7 @@ The name of the secret containing the git credentials used for checking out sour
 
 ### `git-ssh-secret-key` (optional, string)
 
-The key of the secret value containing the SSH key used when checking out source code with SSH as transport.
+The key of the secret value containing the SSH key used when checking out source code with SSH as transport. Defaults to `ssh-key`. Set it to an empty string to skip mounting an SSH key.
 
 ### `mount-hostpath` (optional, string or array)
 
